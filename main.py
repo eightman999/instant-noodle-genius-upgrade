@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 TEXT = (
-    "Stir in a jammy soft egg and a spoon of chili crisp: "
-    "the yolk melts into the broth and turns packet noodles "
-    "into glossy, slurp-worthy gold."
+    "Add one jammy soft egg and a spoon of chili crisp: "
+    "the runny yolk turns thin packet broth into glossy "
+    "restaurant gold in four minutes."
 )
 
 
